@@ -1,10 +1,11 @@
-﻿using Task = Student.Task;
+﻿
+using Student.Todo;
 
 internal class Program
 {
     private static void Main()
     {
-        List<Task> tasks = new List<Task>();
+        TodoList tasks = new TodoList();
 
         while (true)
         {
@@ -39,7 +40,7 @@ internal class Program
     /// Выводит в консоль список записанных задач.
     /// </summary>
     /// <param name="tasks">Список задач.</param>
-    private static void WatchTaskList(List<Task> tasks)
+    private static void WatchTaskList(TodoList tasks)
     {
         Console.WriteLine("Список задач:");
         int listIndex = 0;
@@ -49,7 +50,7 @@ internal class Program
             Console.WriteLine("Задач пока нет.");
         }
 
-        foreach (Task t in tasks)
+        foreach (TodoItem t in tasks.Items)
         {
             Console.WriteLine($"Задача {listIndex + 1}:");
             Console.WriteLine($"Заголовок: {t.Title}");
@@ -67,14 +68,13 @@ internal class Program
     /// Добавляет задачу.
     /// </summary>
     /// <returns>Задача.</returns>
-    private static Task AddTask()
+    private static TodoItem AddTask()
     {
-        Task task = new Task();
+        TodoItem task = new TodoItem();
         Console.WriteLine("Введите заголовок задачи:");
         task.Title = Console.ReadLine() ?? "";
         Console.WriteLine("Введите описание задачи:");
         task.Description = Console.ReadLine() ?? "";
         return task;
     }
-
 }

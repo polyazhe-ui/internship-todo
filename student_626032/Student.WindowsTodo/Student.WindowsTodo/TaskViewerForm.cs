@@ -1,4 +1,4 @@
-using Task = Student.WindowsTodo.Task;
+using Student.Todo;
 
 namespace Student.WindowsTodo
 {
@@ -7,7 +7,7 @@ namespace Student.WindowsTodo
     /// </summary>
     public partial class TaskViewerForm : Form
     {
-        private readonly List<Task> tasks = new List<Task>();
+        private readonly TodoList tasks = new TodoList();
 
         /// <summary>
         /// Инициализирует главную форму приложения.
@@ -26,7 +26,7 @@ namespace Student.WindowsTodo
         {
             gvTask.Rows.Clear();
 
-            foreach (Task task in tasks)
+            foreach (TodoItem task in tasks.Items)
             {
                 int rowIndex = gvTask.Rows.Add(task.Title, task.Description);
                 gvTask.Rows[rowIndex].Tag = task;
@@ -64,7 +64,7 @@ namespace Student.WindowsTodo
                 return;
             }
 
-            if (gvTask.Rows[e.RowIndex].Tag is not Task task)
+            if (gvTask.Rows[e.RowIndex].Tag is not TodoItem task)
             {
                 return;
             }
