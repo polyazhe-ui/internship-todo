@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Student.Todo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6463e4abd60653d73f3c8dcae3f8a5df3d8d2ce5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b117dbcd93bed3b0e7c0822ce247af8cbc9b8de0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Student.Todo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Student.Todo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

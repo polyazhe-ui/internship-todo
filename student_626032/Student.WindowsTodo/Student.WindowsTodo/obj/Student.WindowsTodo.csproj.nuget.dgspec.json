@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\тест\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj": {}
+    "D:\\test\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj": {}
   },
   "projects": {
-    "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\Student.Todo.csproj": {
+    "D:\\test\\student_626032\\Student.Todo\\Student.Todo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\Student.Todo.csproj",
+        "projectUniqueName": "D:\\test\\student_626032\\Student.Todo\\Student.Todo.csproj",
         "projectName": "Student.Todo",
-        "projectPath": "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\Student.Todo.csproj",
+        "projectPath": "D:\\test\\student_626032\\Student.Todo\\Student.Todo.csproj",
         "packagesPath": "C:\\Users\\ZhechkovskayaPK\\.nuget\\packages\\",
-        "outputPath": "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\obj\\",
+        "outputPath": "D:\\test\\student_626032\\Student.Todo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "D:\\тест\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj": {
+    "D:\\test\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\тест\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj",
+        "projectUniqueName": "D:\\test\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj",
         "projectName": "Student.WindowsTodo",
-        "projectPath": "D:\\тест\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj",
+        "projectPath": "D:\\test\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\Student.WindowsTodo.csproj",
         "packagesPath": "C:\\Users\\ZhechkovskayaPK\\.nuget\\packages\\",
-        "outputPath": "D:\\тест\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\obj\\",
+        "outputPath": "D:\\test\\student_626032\\Student.WindowsTodo\\Student.WindowsTodo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -97,8 +97,8 @@
           "net8.0-windows7.0": {
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\Student.Todo.csproj": {
-                "projectPath": "D:\\labs\\test\\internship-todo\\student_626032\\Student.Todo\\Student.Todo.csproj"
+              "D:\\test\\student_626032\\Student.Todo\\Student.Todo.csproj": {
+                "projectPath": "D:\\test\\student_626032\\Student.Todo\\Student.Todo.csproj"
               }
             }
           }
