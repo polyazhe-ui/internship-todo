@@ -1,0 +1,12 @@
+D:\labs\test\internship-todo\student_626032\Student.Todo\bin\Debug\net8.0\Student.Todo.deps.json
+D:\labs\test\internship-todo\student_626032\Student.Todo\bin\Debug\net8.0\Student.Todo.dll
+D:\labs\test\internship-todo\student_626032\Student.Todo\bin\Debug\net8.0\Student.Todo.pdb
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.AssemblyInfoInputs.cache
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.AssemblyInfo.cs
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.csproj.CoreCompileInputs.cache
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.sourcelink.json
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.dll
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\refint\Student.Todo.dll
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\Student.Todo.pdb
+D:\labs\test\internship-todo\student_626032\Student.Todo\obj\Debug\net8.0\ref\Student.Todo.dll
