@@ -1,4 +1,6 @@
-﻿namespace Student.WindowsTodo
+﻿using Student.Todo;
+
+namespace Student.WindowsTodo
 {
     /// <summary>
     /// Вторая форма для создания задачи.
@@ -8,7 +10,7 @@
         /// <summary>
         /// Созданная задача.
         /// </summary>
-        public Task? CreatedTask { get; private set; }
+        public TodoItem? CreatedTask { get; private set; }
 
         /// <summary>
         /// Инициализирует вторую форму приложения.
@@ -54,7 +56,7 @@
                 return;           
             }
 
-            CreatedTask = new Task
+            CreatedTask = new TodoItem
             {
                 Title = taskTitle,
                 Description = tbTaskDescription.Text.Trim()

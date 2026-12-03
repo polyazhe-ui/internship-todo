@@ -1,5 +1,8 @@
 ﻿namespace Student.WindowsTodo
 {
+    /// <summary>
+    /// тест
+    /// </summary>
     partial class TaskCreatorForm
     {
         /// <summary>
