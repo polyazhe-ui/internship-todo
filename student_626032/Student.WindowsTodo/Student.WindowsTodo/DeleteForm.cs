@@ -1,12 +1,12 @@
 ﻿namespace Student.WindowsTodo
 {
     /// <summary>
-    /// Третья форма для подтверждения удаления задачи.
+    /// Форма для подтверждения удаления задачи.
     /// </summary>
     public partial class DeleteForm : Form
     {
         /// <summary>
-        /// Инициализирует третью форму приложения.
+        /// Инициализирует форму удаления приложения.
         /// </summary>
         /// <param> name="taskTitle">Заголовок задачи для удаления.</param>
         public DeleteForm(string taskTitle)

@@ -21,18 +21,18 @@
         public int Count => items.Count;
 
         /// <summary>
-        /// Добавляет задачу в список.
+        /// Добавляет задачу.
         /// </summary>
-        /// <param name="task">Добавляемая задача.</param>
+        /// <param name="task">Задача.</param>
         public void Add(TodoItem task)
         {
             items.Add(task);
         }
 
         /// <summary>
-        /// Удаляет задачу из списка.
+        /// Удаляет задачу.
         /// </summary>
-        /// <param name="task">Удаляемая задача.</param>
+        /// <param name="task">Задача.</param>
         public void Remove(TodoItem task)
         {
             items.Remove(task);
