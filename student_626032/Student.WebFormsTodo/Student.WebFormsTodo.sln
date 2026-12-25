@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Student.WebFormsTodo", "Student.WebFormsTodo\Student.WebFormsTodo.csproj", "{77E8FD52-A1B6-43D9-8818-395C0C2AA4E6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77E8FD52-A1B6-43D9-8818-395C0C2AA4E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77E8FD52-A1B6-43D9-8818-395C0C2AA4E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77E8FD52-A1B6-43D9-8818-395C0C2AA4E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77E8FD52-A1B6-43D9-8818-395C0C2AA4E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9F78F0D-CCF4-499F-8C82-51CA46A4E6FF}
+	EndGlobalSection
+EndGlobal
