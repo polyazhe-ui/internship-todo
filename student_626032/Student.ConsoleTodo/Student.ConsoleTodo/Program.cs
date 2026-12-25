@@ -1,5 +1,4 @@
-﻿
-using Student.Todo;
+﻿using Student.Todo;
 
 internal class Program
 {
